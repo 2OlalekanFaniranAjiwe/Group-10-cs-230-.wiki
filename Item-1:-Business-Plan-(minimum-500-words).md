@@ -1,4 +1,4 @@
-A. Company Name of Fictitious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
+Company Name: VirtuaTouch Labs
 
 B. Long-Term Vision Statement - (write in full paragraphs not bullets)
 what are the goals?
