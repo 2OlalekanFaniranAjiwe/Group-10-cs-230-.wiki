@@ -1,4 +1,4 @@
-Company Name: VirtuaTouch Labs
+A. Company Name: VirtuaTouch Labs
 
 B. Long-Term Vision Statement - (write in full paragraphs not bullets)
 what are the goals?
