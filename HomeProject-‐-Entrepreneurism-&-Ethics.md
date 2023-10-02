@@ -1,0 +1,5 @@
+This project examines the practice of ethics in modern startups and entrepreneurial activities. Your group will form a fictitious company creating a feasible/real technology product or service. You will develop the 4 items below that will discuss not only the fundamental concept behind your company and its founders (your group) but, also highlights its Cultural and Ethical Policies and selected Ethics Board members. Details of what you are to create and a timeline follow. Please treat this as a real startup and you should select ethics board members as real people and describe in their bio what key expertise they bring to your company's ethics board.
+
+You will create a Documentation (GitHub) and YouTube Presentation as detailed below.
+
+Documentation = create a wiki on GitHub shared repository that is public so ALL of us in the class can view it containing the following content (A different page in the wiki for EACH item below) . [GO here for tips on how to create a GitHub wiki](https://guides.github.com/features/wikis/). Also, view the [video overview of the web interface for Github](https://youtu.be/RXymrpDHBlk).
